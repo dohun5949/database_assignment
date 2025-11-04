@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>회원 탈퇴 - 중고마켓</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <div class="logo">
+      <a href="데베.html" style="text-decoration:none; color:inherit;">중고마켓</a>
+    </div>
+
+    <div class="search-bar">
+      <input type="text" placeholder="상품명, 카테고리 검색..." />
+    </div>
+
+    <ul class="menu">
+
+      <li>
+        <a href="#">로그인/회원</a>
+        <ul class="submenu">
+            <li><a href="ss.html">로그인</a></li>
+            <li><a href="sss.html">회원가입</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <a href="#">마이 페이지</a>
+        <ul class="submenu">
+            <li><a href="my_info.html">내 정보</a></li>
+            <li><a href="goods_reg.html">등록한 상품 목록</a></li>
+            <li><a href="reviews.html">후기</a></li>
+            <li><a href="rating.html">평점</a></li>
+            <li><a href="wishlist.html">찜 목록</a></li>
+            <li><a href="withdraw.html">탈퇴하기</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <section id="withdraw" class="page-section">
+      <h2>회원 탈퇴</h2>
+      <div class="withdraw-warning">
+        <h4>정말 탈퇴하시겠습니까?</h4>
+        <p>탈퇴 시 모든 계정 정보, 판매 내역, 후기, 찜 목록이 영구적으로 삭제되며 복구할 수 없습니다. 신중하게 결정해주세요.</p>
+      </div>
+      <form>
+        <div class="form-group">
+          <label for="pw-confirm">비밀번호 확인</label>
+          <input type="password" id="pw-confirm" placeholder="본인 확인을 위해 비밀번호를 입력하세요." />
+        </div>
+        <button type="submit" class="btn btn-danger">회원 탈퇴</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
