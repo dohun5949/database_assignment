@@ -4,14 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>내 상품 관리</title>
-  <link rel="stylesheet" href="style2.css" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <!-- Changed - 드롭다운 메뉴 포함 -->
   <nav>
-    <div class="logo">
-      <a href="데베.html" style="text-decoration:none; color:inherit;">중고마켓</a>
-    </div>
+    <div class="logo">중고마켓</div>
 
     <div class="search-bar">
       <input type="text" placeholder="상품명, 카테고리 검색..." />
@@ -22,8 +20,8 @@
       <li>
         <a href="#">로그인/회원</a>
         <ul class="submenu">
-            <li><a href="ss.html">로그인</a></li>
-            <li><a href="sss.html">회원가입</a></li>
+            <li><a href="login.html">로그인</a></li>
+            <li><a href="signup.html">회원가입</a></li>
         </ul>
       </li>
 
@@ -32,10 +30,9 @@
         <ul class="submenu">
             <li><a href="my_info.html">내 정보</a></li>
             <li><a href="등록.html">등록한 상품 목록</a></li>
-            <li><a href="reviews.html">후기</a></li>
-            <li><a href="rating.html">평점</a></li>
+            <li><a href="rating.html">후기/평점</a></li>
             <li><a href="wishlist.html">찜 목록</a></li>
-            <li><a href="withdraw.html">탈퇴하기</a></li>
+            <li><a href="javascript:void(0);" onclick="openWithdrawPopup()">탈퇴하기</a></li>
         </ul>
       </li>
     </ul>

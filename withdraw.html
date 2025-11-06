@@ -7,38 +7,6 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <nav>
-    <div class="logo">
-      <a href="데베.html" style="text-decoration:none; color:inherit;">중고마켓</a>
-    </div>
-
-    <div class="search-bar">
-      <input type="text" placeholder="상품명, 카테고리 검색..." />
-    </div>
-
-    <ul class="menu">
-
-      <li>
-        <a href="#">로그인/회원</a>
-        <ul class="submenu">
-            <li><a href="ss.html">로그인</a></li>
-            <li><a href="sss.html">회원가입</a></li>
-        </ul>
-      </li>
-
-      <li>
-        <a href="#">마이 페이지</a>
-        <ul class="submenu">
-            <li><a href="my_info.html">내 정보</a></li>
-            <li><a href="goods_reg.html">등록한 상품 목록</a></li>
-            <li><a href="reviews.html">후기</a></li>
-            <li><a href="rating.html">평점</a></li>
-            <li><a href="wishlist.html">찜 목록</a></li>
-            <li><a href="withdraw.html">탈퇴하기</a></li>
-        </ul>
-      </li>
-    </ul>
-  </nav>
 
   <main class="container">
     <section id="withdraw" class="page-section">
@@ -47,14 +15,49 @@
         <h4>정말 탈퇴하시겠습니까?</h4>
         <p>탈퇴 시 모든 계정 정보, 판매 내역, 후기, 찜 목록이 영구적으로 삭제되며 복구할 수 없습니다. 신중하게 결정해주세요.</p>
       </div>
-      <form>
+      
+      <form onsubmit="return false;">
         <div class="form-group">
           <label for="pw-confirm">비밀번호 확인</label>
           <input type="password" id="pw-confirm" placeholder="본인 확인을 위해 비밀번호를 입력하세요." />
         </div>
-        <button type="submit" class="btn btn-danger">회원 탈퇴</button>
+        
+        <button type="button" class="btn btn-danger" onclick="confirmWithdrawal()">
+          회원 탈퇴
+        </button>
       </form>
     </section>
   </main>
+
+  <script>
+    function confirmWithdrawal() {
+    // 1. 페이지의 비밀번호 입력창에서 값을 가져옵니다.
+    const passwordOnPage = document.getElementById('pw-confirm').value;
+
+    // 2. 입력값이 비어있는지 확인합니다.
+    if (passwordOnPage === '') {
+      alert('비밀번호를 먼저 입력해주세요.');
+      document.getElementById('pw-confirm').focus(); // 입력창에 포커스
+      return; // 함수 종료
+    }
+
+    // 3. (비밀번호가 입력되었다고 가정하고) 바로 'confirm' 팝업을 띄웁니다.
+    // 🔽 요청하신 대로 이 부분만 남깁니다. 🔽
+    if (confirm("정말 탈퇴하시겠습니까? (이 작업은 되돌릴 수 없습니다.)")) {
+      
+      // '확인'을 누른 경우
+      // (실제 DB 연동 시) 여기서 passwordOnPage가 DB와 일치하는지 최종 확인합니다.
+      // 지금은 사용자의 요청대로 '정확하다고 가정'합니다.
+      
+      alert('탈퇴 처리되었습니다.');
+      window.close(); // 팝업창 닫기
+      
+    } else {
+      // '취소'를 누른 경우
+      alert('탈퇴가 취소되었습니다.');
+    }
+  }
+  </script>
+
 </body>
 </html>
